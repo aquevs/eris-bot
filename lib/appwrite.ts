@@ -1,4 +1,4 @@
-import { Client, Account } from 'appwrite';
+import { Client, Account, OAuthProvider } from 'appwrite';
 
 const client = new Client()
     .setEndpoint(process.env.NEXT_PUBLIC_APPWRITE_ENDPOINT || 'https://fra.cloud.appwrite.io/v1')
@@ -11,7 +11,7 @@ export { client };
 export const loginWithDiscord = async () => {
     try {
         await account.createOAuth2Session(
-            'discord',
+            OAuthProvider.Discord,
             `${window.location.origin}/`,
             `${window.location.origin}/`
         );

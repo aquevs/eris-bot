@@ -25,9 +25,6 @@ const nextConfig = {
   // Compress responses
   compress: true,
   // Enable experimental features for better performance
-  experimental: {
-    optimizeCss: true,
-  },
 }
 
 export default nextConfig

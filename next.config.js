@@ -11,10 +11,6 @@ const nextConfig = {
   swcMinify: true,
   poweredByHeader: false,
   reactStrictMode: true,
-  // Optimized for both Vercel and Replit
-  experimental: {
-    optimizeCss: true,
-  },
 };
 
 module.exports = nextConfig;
